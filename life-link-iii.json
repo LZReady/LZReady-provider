@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "life-link-iii",
+  "name": "Life Link III",
+  "region": "Minnesota / Wisconsin (not-for-profit consortium)",
+  "bases": [
+    { "name": "Rice Lake, WI — Rice Lake Regional / Carl's Field (KRPD)", "lat": 45.4201, "lng": -91.7733, "note": "exact airport coords (KRPD); nearest LLIII base to Durand WI (~50 mi N)" },
+    { "name": "Marshfield, WI", "lat": 44.6688, "lng": -90.1718, "note": "city approx — verify exact base/helipad" },
+    { "name": "Rhinelander, WI", "lat": 45.6311, "lng": -89.4123, "note": "city approx — verify" },
+    { "name": "Alexandria, MN", "lat": 45.8852, "lng": -95.3776, "note": "city approx — verify" },
+    { "name": "Blaine, MN", "lat": 45.1608, "lng": -93.2349, "note": "city approx — also fixed-wing base" },
+    { "name": "Brainerd, MN", "lat": 46.3580, "lng": -94.2008, "note": "city approx — verify" },
+    { "name": "Detroit Lakes, MN", "lat": 46.8172, "lng": -95.8453, "note": "city approx — verify" },
+    { "name": "Duluth, MN", "lat": 46.7867, "lng": -92.1005, "note": "city approx — verify" },
+    { "name": "Hibbing, MN", "lat": 47.4271, "lng": -92.9377, "note": "city approx — verify" },
+    { "name": "Rush City, MN", "lat": 45.6855, "lng": -92.9646, "note": "city approx — verify" },
+    { "name": "Willmar, MN", "lat": 45.1219, "lng": -95.0433, "note": "city approx — verify" }
+  ],
+  "source": {
+    "title": "Life Link III public site + 'Landing Zone Selection & Preparation' card",
+    "ref": "Landing-Zone-Guideli-AFF112 (2018)",
+    "url": "https://www.lifelinkiii.com/wp-content/uploads/2018/10/Landing-Zone-Guideli-AFF112.pdf",
+    "retrieved": "2026-06-28",
+    "disclaimer": "SAMPLE/DEMO data from public sources. Only the Rice Lake base has exact coords; other base coords are city approximations. VERIFY all values with Life Link III."
+  },
+  "dispatchPhone": "800-328-1377 (Communication Center, 24/7)",
+  "commsProtocol": "24/7 Communication Center (CAD + Radio-over-IP across MN/WI, satellite GPS tracking). One-call transport requests; OneLink app also available. No discrete public LZ radio frequency is published.",
+  "radioFrequencies": [],
+  "preferredCoordFormat": null,
+  "units": { "distance": "feet", "windSpeed": null, "northRef": null },
+  "lzRequirements": {
+    "minSize": "at least 100 ft x 100 ft",
+    "minSizeDay": null,
+    "minSizeNight": null,
+    "surface": "Firm and level; free of debris, posts, large rocks, and loose items.",
+    "slope": "No more than ~5 degrees maximum slope.",
+    "approachDeparture": "Approach/departure paths clear of wires, trees, antennas, poles, and other obstructions.",
+    "obstacles": "Identify and report wires, trees, antennas, poles, and other obstructions.",
+    "hazmat": null
+  },
+  "markingRules": "Mark the four corners of the LZ — day: highly visible objects; night: low-beam vehicle lights, rotating beacons, or secure battery-operated lighting. Maintain at least 100 ft standoff during takeoff/landing. Tail-rotor guard positioned at least 50 ft behind the tail (50'-75' guard zone). Restrict access; never approach/depart at the rear of the aircraft; never hold anything overhead (e.g., IV bags); secure loose items.",
+  "lightingRules": "Night: do NOT shine white lights (headlights/spotlights) toward the helicopter.",
+  "notes": "User's 'Lifelink out of Rice Lake' = Life Link III; the Rice Lake, WI base (KRPD) is the nearest LLIII base to Durand, WI. 11 helicopter bases (8 MN, 3 WI); fixed-wing from Blaine, MN. LZ numbers are from the official 2018 LZ card, corroborated by LLIII LZ-training/safety pages. Replace city-approx base coords with actual airport/helipad lat-lng before production. Third-party scanner sites list a WISCOM talkgroup — unofficial; not included here. Free LZ training offered to fire/EMS/LE."
+}

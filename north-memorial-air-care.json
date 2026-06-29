@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "north-memorial-air-care",
+  "name": "North Memorial Air Care",
+  "region": "Minnesota + parts of WI / IA / Dakotas",
+  "bases": [
+    { "name": "Siren, WI — Burnett County Airport (KRZN)", "lat": 45.8235, "lng": -92.3737, "note": "exact airport coords; nearest base to Durand WI (~65-75 mi NW)" },
+    { "name": "Princeton, MN", "lat": 45.5697, "lng": -93.5797, "note": "city approx — verify" },
+    { "name": "Faribault, MN", "lat": 44.2997, "lng": -93.2688, "note": "city approx — verify" },
+    { "name": "Brainerd, MN", "lat": 46.3580, "lng": -94.2008, "note": "city approx — verify" },
+    { "name": "Grand Rapids, MN", "lat": 47.2372, "lng": -93.5301, "note": "city approx — verify" },
+    { "name": "Bemidji, MN", "lat": 47.4736, "lng": -94.8803, "note": "city approx — verify" },
+    { "name": "Redwood Falls, MN", "lat": 44.5394, "lng": -95.1167, "note": "city approx — verify" }
+  ],
+  "source": {
+    "title": "North Memorial Air Care",
+    "ref": null,
+    "url": "https://ambulanceservices.northmemorial.com/air-care/",
+    "retrieved": "2026-06-28",
+    "disclaimer": "SAMPLE/DEMO data. Non-airport base coords are city approximations. VERIFY with North Memorial."
+  },
+  "dispatchPhone": "763-581-9552 (Air Care request line, all bases)",
+  "commsProtocol": null,
+  "radioFrequencies": [],
+  "preferredCoordFormat": null,
+  "units": { "distance": "feet", "windSpeed": null, "northRef": null },
+  "lzRequirements": {
+    "minSize": null,
+    "minSizeDay": null,
+    "minSizeNight": null,
+    "surface": null,
+    "slope": null,
+    "approachDeparture": null,
+    "obstacles": null,
+    "hazmat": null
+  },
+  "markingRules": null,
+  "lightingRules": null,
+  "notes": "Outer-edge / backup option for Durand, WI — nearest base Siren, WI (~65-75 mi NW). Request line 763-581-9552 confirmed on North Memorial's page; a 800-247-0229 line appears in third-party listings (unverified). No public LZ briefing card found. Offers LZ safety (ACE) training."
+}

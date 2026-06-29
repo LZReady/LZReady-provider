@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "gundersen-air",
+  "name": "GundersenAIR",
+  "region": "Western WI / NE Iowa / SE Minnesota (La Crosse area)",
+  "bases": [
+    { "name": "Sparta, WI — Sparta/Fort McCoy Airport (KCMY)", "lat": 43.9587, "lng": -90.7378, "note": "exact airport coords (KCMY); nearest GundersenAIR base to Durand WI (~50-60 mi S)" },
+    { "name": "La Crosse, WI — Gundersen hospital heliport (FAA 84WI)", "lat": 43.8138, "lng": -91.2519, "note": "hospital location approx — verify exact heliport" },
+    { "name": "Decorah, IA — Decorah Municipal Airport (KDEH)", "lat": 43.2755, "lng": -91.7393, "note": "exact airport coords (KDEH)" }
+  ],
+  "source": {
+    "title": "GundersenAIR clinician page (Emplify Health by Gundersen)",
+    "ref": null,
+    "url": "https://www.gundersenhealth.org/for-clinicians-professionals/gundersenair",
+    "retrieved": "2026-06-28",
+    "disclaimer": "SAMPLE/DEMO data from public pages. VERIFY with GundersenAIR."
+  },
+  "dispatchPhone": "800-527-1200 (emergency air-transport request); business 608-775-4963",
+  "commsProtocol": "Aircraft operated by Metro Aviation (FAA Part 135). Emergency dispatch via 800-527-1200.",
+  "radioFrequencies": [],
+  "preferredCoordFormat": null,
+  "units": { "distance": "feet", "windSpeed": null, "northRef": null },
+  "lzRequirements": {
+    "minSize": "at least 100 ft x 100 ft",
+    "minSizeDay": null,
+    "minSizeNight": null,
+    "surface": "Level, well-lit, free of debris.",
+    "slope": null,
+    "approachDeparture": "Clear of wires and trees.",
+    "obstacles": "Clear of wires and trees.",
+    "hazmat": null
+  },
+  "markingRules": "Keep people at least 100 ft from the landing area (rotor wash gusts up to ~120 mph).",
+  "lightingRules": null,
+  "notes": "Formerly MedLink Air. Sparta (KCMY) is the nearest GundersenAIR base to Durand, WI. Public LZ guidance is basic (100x100 ft, level, lit, clear of wires/trees, people 100 ft back) — no day/night split, slope, or NVG specifics published. La Crosse heliport coords approximate. A 608-782-7300 dispatch line appears in third-party listings (unverified)."
+}

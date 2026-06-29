@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "mayo-one",
+  "name": "Mayo One",
+  "region": "Upper Midwest (MN / IA / WI)",
+  "bases": [
+    { "name": "Rochester, MN", "lat": 44.0216, "lng": -92.4699, "note": "approximate city/base location — verify" },
+    { "name": "Eau Claire, WI — Chippewa Valley Regional Airport (KEAU)", "lat": 44.8658, "lng": -91.4843, "note": "exact airport coords (KEAU); nearest air-medical base to Durand WI (~30 mi NE)" },
+    { "name": "Mankato, MN", "lat": 44.1636, "lng": -93.9994, "note": "approximate city/base location — verify" }
+  ],
+  "source": {
+    "title": "Mayo One Landing Zone (LZ) Coordinator's Communication Briefing Card",
+    "ref": "MC1578-45rev0713",
+    "url": "https://chippewafiredistrict.com/wp/wp-content/uploads/2017/10/Landing-Zone.pdf",
+    "retrieved": "2026-06-28",
+    "disclaimer": "SAMPLE/DEMO data transcribed from a public 2013 briefing card. VERIFY every value with Mayo One before operational use."
+  },
+  "dispatchPhone": "800-237-6822 (toll-free) / 507-255-2808 — Mayo Clinic Ambulance Emergency Communications Center, 24/7",
+  "commsProtocol": "Only ONE pre-hospital provider / first responder communicates directly with Mayo One. Assign an LZ coordinator for air-to-ground comms and verify channel/frequency. The LZ coordinator must remain in communication with the aircraft during all phases of flight.",
+  "radioFrequencies": [
+    {
+      "region": "Minnesota",
+      "entries": [
+        "800 MHz local PSAP assigns the state TAC channel",
+        "MNCEF 155.475 (VLAW)",
+        "Statewide EMS 155.280"
+      ]
+    },
+    {
+      "region": "Iowa",
+      "entries": ["Mutual Aid 155.475"]
+    },
+    {
+      "region": "Wisconsin",
+      "entries": [
+        "MARC 2 151.280 (Tone 136.5)",
+        "EMS C 155.280 (D 156)",
+        "Point-to-point if unable to contact using the above"
+      ]
+    }
+  ],
+  "preferredCoordFormat": "DMS",
+  "units": {
+    "distance": "feet",
+    "windSpeed": null,
+    "northRef": null
+  },
+  "lzRequirements": {
+    "minSize": "100 ft x 100 ft",
+    "minSizeDay": null,
+    "minSizeNight": null,
+    "surface": "LZ coordinator describes the LZ area: size, condition, and type of surface.",
+    "slope": "LZ coordinator describes the degree of slope.",
+    "groundClearance": "No vegetation or objects over ~18 inches (~46 cm) tall in the LZ — confirm exact value with Mayo One.",
+    "approachDeparture": "Obstruction-free approach AND departure paths. Clearance envelope rises from ~30 ft at the LZ to a minimum of 60 ft out to ~300 ft. Clearly describe approach/departure-path obstructions.",
+    "obstacles": "Clearly describe all obstructions and their direction: wires, poles, trees, antennas.",
+    "hazmat": "Identify any hazardous material on scene."
+  },
+  "markingRules": "Position emergency vehicles UNDER wires or other hazards intersecting the LZ (makes the otherwise-invisible wires visible to the pilot). Describe the vehicles/equipment used to secure the LZ. Assign a tail-rotor guard. Do NOT allow moving vehicles during approach, departure, or while the aircraft is on scene. Secure the LZ perimeter and prevent unauthorized persons from entering.",
+  "lightingRules": "Night: the Mayo One pilot may request bright lights turned OFF for night-vision-goggle (NVG) use. NEVER direct white light, spotlights, floodlights, or headlights toward the aircraft or pilot.",
+  "notes": "LZ requirements transcribed from the 2013 LZ Coordinator briefing card (ref MC1578-45rev0713). Coordinate format: Mayo One prefers DMS; decimal (DD) is acceptable if necessary. Dispatch phone added from the Mayo Clinic Ambulance Service site (not on the card); Eau Claire base upgraded to exact KEAU airport coords (nearest air-medical base to Durand WI). Rochester (rooftop helipad at Saint Marys) and Mankato coords remain approximate. Wind/north units were not specified — confirm with Mayo One."
+}
